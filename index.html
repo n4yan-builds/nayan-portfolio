@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Nayan | Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
 </head>
 
 <body>
@@ -115,7 +117,12 @@
                       rows="5"
                       required></textarea>
 
-            <button type="submit" id="sendBtn">
+            <div class="g-recaptcha"
+     data-sitekey="6LcnDDcuAAAAAJzu-sJTzzVICJmf9U1Ic9dsQeDc"
+     data-theme="dark">
+</div>
+
+<button type="submit" id="sendBtn">
                 Send Message ↗
             </button>
 
@@ -173,6 +180,18 @@ contactForm.addEventListener("submit", async function(event) {
 
     event.preventDefault();
 
+    if (typeof grecaptcha === "undefined") {
+    contactStatus.textContent = "CAPTCHA failed to load. Please refresh.";
+    contactStatus.style.color = "#ef4444";
+    return;
+}
+
+if (!grecaptcha.getResponse()) {
+    contactStatus.textContent = "Please verify that you are not a robot.";
+    contactStatus.style.color = "#ef4444";
+    return;
+}
+
     if (typeof window.emailjs === "undefined") {
         contactStatus.textContent = "Email service failed to load. Please refresh.";
         contactStatus.style.color = "#ef4444";
@@ -198,6 +217,7 @@ contactForm.addEventListener("submit", async function(event) {
         contactStatus.style.color = "#4ade80";
 
         contactForm.reset();
+grecaptcha.reset();
 
     } catch (error) {
 
