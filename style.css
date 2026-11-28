@@ -62,3 +62,31 @@ header{background:#0c0c0ce8;padding:18px 4.2%;} .hero{position:relative;isolatio
     font-size: 14px;
     margin-top: 5px;
 }
+/* Premium social links */
+#links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+    margin: 30px 0;
+}
+
+#links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #e5e5e5;
+    font-size: 16px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+#links a i {
+    color: #c9a65b;
+    font-size: 22px;
+}
+
+#links a:hover {
+    color: #c9a65b;
+    transform: translateY(-4px);
+}
