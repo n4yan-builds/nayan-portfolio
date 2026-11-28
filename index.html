@@ -1,62 +1,224 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nayan | Portfolio</title><link rel="stylesheet" href="style.css"><header><a id="brand" href="#home">NR.</a><button id="menu">Menu</button><nav><a href="#about">About</a><a href="#work">Work</a><a href="#frames">Frames</a><a href="#contact">Contact</a><button id="studio">Admin</button></nav></header><main id="home"><section class="hero"><div id="heroBackground" class="hero-background" aria-hidden="true"></div><div class="hero-copy"><small class="availability">● AVAILABLE FOR SELECT PROJECTS</small><h1>Engineering<br><em>the Future.</em><br><span class="hero-last">Capturing <em>the Present.</em></span></h1><div class="hero-meta"><span id="intro"></span><span>A portfolio by <strong id="heroName">NAYAN RAI</strong><br>B.Tech · CSE / IoT / Security</span></div><div class="hero-actions"><a class="cta" href="#work">Explore my work ↘</a><a href="#contact">Contact me ↗</a></div></div></section><section id="about"><small>01 / ABOUT</small><h2>Building a foundation<br><em>for what’s next.</em></h2><div class="split"><img id="portrait" hidden alt="Portfolio portrait"><div><h3 id="name"></h3><p id="bio"></p><p>B.Tech · Computer Science & Engineering</p><p>IoT · Cyber Security · Blockchain</p></div></div></section><section><small>02 / CAPABILITIES</small><h2>Technical fluency.<br><em>Creative intent.</em></h2><div class="skills">C / C++ · Python · MATLAB · HTML / CSS / JS · IoT / ESP32 · Photography · Cinematography</div></section><section id="work" class="paper"><small>03 / SELECTED WORK</small><h2>Work in progress,<br><em>ideas in motion.</em></h2><div id="projects"></div></section><section id="frames"><small>04 / VISUAL STORIES</small><h2>Frames from<br><em>the field.</em></h2><div id="gallery" class="grid"></div></section><section><small>05 / ACHIEVEMENTS</small><h2>Leave room for<br><em>the receipts.</em></h2><div id="achievements"></div></section><section id="contact"><small>06 / CONTACT</small><h2>Let’s make<br><em>something real.</em></h2><div id="links"></div><form id="contactForm">
-  <input type="text" name="from_name"
-    placeholder="Your name" required>
 
-  <input type="email" name="reply_to"
-    placeholder="Your email" required>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Nayan | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-  <textarea name="message"
-    placeholder="Tell me about your project"
-    rows="5" required></textarea>
+<body>
 
-  <button type="submit" id="sendBtn">
-    Send Message ↗
-  </button>
+<header>
+    <a id="brand" href="#home">NR.</a>
+    <button id="menu">Menu</button>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#frames">Frames</a>
+        <a href="#contact">Contact</a>
+        <button id="studio">Admin</button>
+    </nav>
+</header>
 
-  <p id="contactStatus" role="status"></p>
-</form></section></main><footer>Independent portfolio · Built with intent.</footer><dialog id="room"><button id="close">Close</button><h2>Control <em>room.</em></h2><form id="login"><input type="email" name="email" placeholder="Email" required><input type="password" name="password" placeholder="Password" required><button>Sign in</button></form><div id="editor" hidden><p>Edit profile and content below. Use Add or Remove to manage entries.</p><div id="fields"></div><button id="save">Save changes</button><button id="logout">Sign out</button></div><p id="status" role="status"></p></dialog>
+<main id="home">
+
+    <section class="hero">
+        <div id="heroBackground" class="hero-background" aria-hidden="true"></div>
+
+        <div class="hero-copy">
+            <small class="availability">● AVAILABLE FOR SELECT PROJECTS</small>
+
+            <h1>
+                Engineering<br>
+                <em>the Future.</em><br>
+                <span class="hero-last">Capturing <em>the Present.</em></span>
+            </h1>
+
+            <div class="hero-meta">
+                <span id="intro"></span>
+                <span>A portfolio by <strong id="heroName">NAYAN RAI</strong><br>
+                B.Tech · CSE / IoT / Security</span>
+            </div>
+
+            <div class="hero-actions">
+                <a class="cta" href="#work">Explore my work ↘</a>
+                <a href="#contact">Contact me ↗</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <small>01 / ABOUT</small>
+        <h2>Building a foundation<br><em>for what’s next.</em></h2>
+
+        <div class="split">
+            <img id="portrait" hidden alt="Portfolio portrait">
+
+            <div>
+                <h3 id="name"></h3>
+                <p id="bio"></p>
+                <p>B.Tech · Computer Science & Engineering</p>
+                <p>IoT · Cyber Security · Blockchain</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <small>02 / CAPABILITIES</small>
+        <h2>Technical fluency.<br><em>Creative intent.</em></h2>
+
+        <div class="skills">
+            C / C++ · Python · MATLAB · HTML / CSS / JS · IoT / ESP32 · Photography · Cinematography
+        </div>
+    </section>
+
+    <section id="work" class="paper">
+        <small>03 / SELECTED WORK</small>
+        <h2>Work in progress,<br><em>ideas in motion.</em></h2>
+        <div id="projects"></div>
+    </section>
+
+    <section id="frames">
+        <small>04 / VISUAL STORIES</small>
+        <h2>Frames from<br><em>the field.</em></h2>
+        <div id="gallery" class="grid"></div>
+    </section>
+
+    <section>
+        <small>05 / ACHIEVEMENTS</small>
+        <h2>Leave room for<br><em>the receipts.</em></h2>
+        <div id="achievements"></div>
+    </section>
+
+    <section id="contact">
+        <small>06 / CONTACT</small>
+        <h2>Let’s make<br><em>something real.</em></h2>
+
+        <div id="links"></div>
+
+        <form id="contactForm" method="post">
+
+            <input type="text"
+                   name="from_name"
+                   placeholder="Your name"
+                   required>
+
+            <input type="email"
+                   name="reply_to"
+                   placeholder="Your email"
+                   required>
+
+            <textarea name="message"
+                      placeholder="Tell me about your project"
+                      rows="5"
+                      required></textarea>
+
+            <button type="submit" id="sendBtn">
+                Send Message ↗
+            </button>
+
+            <p id="contactStatus" role="status"></p>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    Independent portfolio · Built with intent.
+</footer>
+
+<dialog id="room">
+
+    <button id="close">Close</button>
+
+    <h2>Control <em>room.</em></h2>
+
+    <form id="login">
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button>Sign in</button>
+    </form>
+
+    <div id="editor" hidden>
+        <p>Edit profile and content below. Use Add or Remove to manage entries.</p>
+        <div id="fields"></div>
+        <button id="save">Save changes</button>
+        <button id="logout">Sign out</button>
+    </div>
+
+    <p id="status" role="status"></p>
+
+</dialog>
+
+<!-- Existing Portfolio JavaScript -->
+
 <script type="module" src="app.js"></script>
+
+<!-- EmailJS Library -->
 
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
+<!-- Contact Form Integration -->
+
 <script>
-emailjs.init({
-    publicKey: "4GjQMgVsYmtUC55GB"
-});
 
-document.getElementById("contactForm").addEventListener("submit", async function(e) {
-    e.preventDefault();
+const contactForm = document.getElementById("contactForm");
+const sendButton = document.getElementById("sendBtn");
+const contactStatus = document.getElementById("contactStatus");
 
-    const button = document.getElementById("sendBtn");
-    const status = document.getElementById("contactStatus");
+contactForm.addEventListener("submit", async function(event) {
 
-    button.disabled = true;
-    button.textContent = "Sending...";
-    status.textContent = "";
+    event.preventDefault();
+
+    if (typeof window.emailjs === "undefined") {
+        contactStatus.textContent = "Email service failed to load. Please refresh.";
+        contactStatus.style.color = "#ef4444";
+        return;
+    }
+
+    sendButton.disabled = true;
+    sendButton.textContent = "Sending...";
+    contactStatus.textContent = "";
 
     try {
-        await emailjs.sendForm(
+
+        await window.emailjs.sendForm(
             "service_t64h4nq",
             "template_4mfjkrm",
-            this
+            contactForm,
+            {
+                publicKey: "4GjQMgVsYmtUC55GB"
+            }
         );
 
-        status.textContent = "Message sent successfully!";
-        status.style.color = "#4ade80";
-        this.reset();
+        contactStatus.textContent = "Message sent successfully!";
+        contactStatus.style.color = "#4ade80";
+
+        contactForm.reset();
 
     } catch (error) {
-        status.textContent = "Failed to send: " + (error.text || error.message || "Unknown error");
-        status.style.color = "#ef4444";
-        console.error(error);
+
+        console.error("EmailJS Error:", error);
+
+        contactStatus.textContent =
+            "Failed to send: " +
+            (error.text || error.message || "Unknown error");
+
+        contactStatus.style.color = "#ef4444";
 
     } finally {
-        button.disabled = false;
-        button.textContent = "Send Message ↗";
+
+        sendButton.disabled = false;
+        sendButton.textContent = "Send Message ↗";
+
     }
+
 });
+
 </script>
 
 </body>
 </html>
-
